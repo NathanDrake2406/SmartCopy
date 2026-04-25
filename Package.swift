@@ -10,7 +10,7 @@ let package = Package(
         .executable(name: "SmartCopy", targets: ["SmartCopy"])
     ],
     dependencies: [
-        .package(url: "https://github.com/sindresorhus/KeyboardShortcuts", from: "1.0.0")
+        .package(url: "https://github.com/sindresorhus/KeyboardShortcuts", from: "1.17.0")
     ],
     targets: [
         .executableTarget(
